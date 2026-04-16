@@ -1,0 +1,124 @@
+.{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;  
+}
+
+body{
+ background: #e6ebf3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;   
+}
+
+*/ Main Container */
+.Container {
+  display: flex;
+  width: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: white;  
+}
+
+*/ Left Card */
+.result-card {
+ flex: 1;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(180deg, #6a5cff, #4a2fd3);
+}
+
+.result-card h3 {
+   margin-bottom: 20px;
+  opacity: 0.8;  
+}
+
+.Circle {
+ width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   
+}
+
+.Cicrcle h1 {
+ font-size: 40px;   
+}
+
+.Circle p {
+ font-size: 14px;
+  opacity: 0.7;   
+}
+
+.result-card h2 {
+ margin-bottom: 10px;   
+}
+
+.desc {
+ font-size: 14px;
+  opacity: 0.8;   
+}
+
+*/ Right Card */
+.summary-card {
+flex: 1;
+  padding: 30px;    
+}
+
+.summary-Card h3 {
+margin-bottom: 20px;    
+}
+
+/* Items */
+.item {
+display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-size: 14px;    
+}
+
+*/ Colors */
+.reaction {
+ background: #ffe5e5;
+  color: #d64545;    
+}
+
+.memory {
+ background: #fff4cc;
+  color: #d4a200;   
+}
+
+.verbal {
+ background: #e0f7f1;
+  color: #1aa179;    
+}
+
+.visual {
+ background: #e6e6ff;
+  color: #4a4aff;   
+}
+
+*/ Button */
+button {
+width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 25px;
+  background: #2f3b55;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;    
+}
+
+button.hover {
+opacity: 0.9;    
+}
